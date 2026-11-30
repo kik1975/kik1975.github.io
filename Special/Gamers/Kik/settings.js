@@ -1,8 +1,8 @@
 var isLiteVersion = false;
-var graalStr = ["10864 6020 4003 2662 1770","6943 3847 2558 1701 1131","",""];
+var graalStr = ["11212 6213 4131 2747 1827","7091 3929 2613 1738 1156","",""];
 var accs = 2;
 var accNames = ["ВКонтакте","Юля","",""];
-var baseStr = ["9447 5235 3481 2315 1539","6037 3345 2225 1480 984","",""];
+var baseStr = ["","","",""];
 var videoBonuses = [13,13,12,12];
 var isAutoLevel = [true,true,true,true];
 var begDates = [[2026, 7, 24],[2026, 7, 24],[2022, 5, 11],[2022, 5, 11]];
