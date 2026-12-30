@@ -1,5 +1,5 @@
 var isLiteVersion = false;
-var graalStr = ["11618 6438 4281 2847 1893","","",""];
+var graalStr = ["11618 6438 4281 2847 1893","7536 4176 2777 1847 1228","",""];
 var accs = 2;
 var accNames = ["ВКонтакте","Юля","",""];
 var baseStr = ["","","",""];
